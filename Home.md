@@ -50,8 +50,7 @@ Test case sample:
 A base class for creating fixtures that could setup and tear down. The derived class is to be used with XUnit.ICollectionFixture.
 
 
-# Class Fonlow.Testing.Http
-
+# Assembly Fonlow.Testing.Http
 
 NuGet: https://www.nuget.org/packages/Fonlow.Testing.Http
 
