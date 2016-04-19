@@ -1,6 +1,6 @@
 This component set is for you to construct unit testing and integration testing with dependencies on external resources like services, security and database etc.
 
-The documentation here is minimal. And in the following chapters, if no detailed description is given, you are going to read the doc comments of classes and the cases of the unit testing or integration testing.
+The documentation here is minimal. And in the following chapters, if no detailed description is given, you are going to read the doc comments of classes and the cases of the unit testing or integration testing either in code or in this wiki.
 
 # Assembly Fonlow.Testing.Service
 
