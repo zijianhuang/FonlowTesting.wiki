@@ -1,4 +1,4 @@
-There are fixtures that are for using other libraries more efficiently, and the code could be tool trivial to be included in the FonlowTesting libraries. They are available through source code samples.
+There are fixtures for using other libraries more efficiently, and the code could be too trivial to be included in the FonlowTesting libraries. They are available through source code samples.
 
 # BrowserFixture
 If you are usingOpenQA.Selenium for basic frontend testing with a browser, a BrowserFixture may be handy.
