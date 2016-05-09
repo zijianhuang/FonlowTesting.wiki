@@ -1,6 +1,6 @@
-This component set is for you to construct unit testing and integration testing with dependencies on external resources like services, security and database etc.
+This component set is for you to construct unit testing and integration testing with dependencies on external resources like services, databases and security etc.
 
-The documentation here is minimal. And in the following chapters, if no detailed description is given, you are going to read the doc comments of classes and the cases of the unit testing or integration testing either in code or in this wiki.
+The documentation here is minimal. And in the following chapters, if no detailed description is given, you are going to read the doc comments of classes and the cases of the unit testing or integration testing.
 
 # Assembly Fonlow.Testing.Service
 
@@ -20,7 +20,7 @@ Example config:
     <add key="Testing_BaseUrl" value="http://localhost:4060/" />
 
 ## Class IisExpressFixture
-Mainly for launching IIS Express only once for one or multiple test classes that talk to the same Website.
+Mainly for launching IIS Express only once for one or multiple test classes in the same assembly that talk to the same Website.
 
 Test cases: IntegrationTests.IisExpressFistureTests
 
