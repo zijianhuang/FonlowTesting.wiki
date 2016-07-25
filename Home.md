@@ -62,6 +62,23 @@ If all test cases in an assembly are using the same base URL and the same creden
 
 Sample:
 
+    public class TestConstants
+    {
+        public const string IisExpressAndInit = "IISExpressStartup";
+    }
+
+    /// <summary>
+    /// Load IIS Express once for all test classes using the same Collection
+    /// http://xunit.github.io/docs/shared-context.html
+    /// </summary>
+    [CollectionDefinition(TestConstants.IisExpressAndInit)]
+    public class IisCollection : ICollectionFixture<Fonlow.Testing.IisExpressFixture>
+    {
+        // This class has no code, and is never created. Its purpose is simply
+        // to be the place to apply [CollectionDefinition] and all the
+        // ICollectionFixture<> interfaces.
+    }
+
     [Collection(TestConstants.IisExpressAndInit)]
     public class ValuesTests : IClassFixture<DefaultHttpClientFixture>
     {
