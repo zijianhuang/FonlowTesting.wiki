@@ -137,6 +137,7 @@ Sample:
 
         }
 
+# [More Samples](https://webapiclientgen.codeplex.com/SourceControl/latest#Tests/IntegrationTests/EntitiesApiIntegration.cs)
 
 # [[More Fixtures]]
 
