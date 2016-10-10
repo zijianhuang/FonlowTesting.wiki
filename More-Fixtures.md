@@ -93,9 +93,10 @@ To use a Web browser, you need to copy respective browser driver to a local path
 For Google Chrome, download from https://sites.google.com/a/chromium.org/chromedriver/downloads
 
 It is recommended to use Google Chrome:
-# Comprehensive support for front-end debugging.
-# Each instance is with a process.
-# Over years, it seem that Chrome has less breaking changes than other browsers when dealing with Selenium.
+
+1. Comprehensive support for front-end debugging.
+2. Each instance is with a process.
+3. Over years, it seem that Chrome has less breaking changes than other browsers when dealing with Selenium.
 
 ### Internet Explorer 
 
@@ -103,5 +104,8 @@ For Internet Explorer, download the Internet Explorer Driver Server from from ht
 
 It is recommended to use the 32-bit one, since the 64-bit one is very slow in a Windows 64 bit machine.
 
+Also read the instructions at https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#Required_Configuration
+
+### Firefox
 
 Noted that Visual Studio will recognize the new path after restarting VS.
