@@ -83,3 +83,25 @@ namespace WebIntegrationTests
         }
 
 ```
+
+## DriverServer setup
+
+To use a Web browser, you need to copy respective browser driver to a local path defined in Windows Environment Variable Path, for example, c:\SeleniumDriverServers.
+
+### Google Chrome
+
+For Google Chrome, download from https://sites.google.com/a/chromium.org/chromedriver/downloads
+
+It is recommended to use Google Chrome:
+# Comprehensive support for front-end debugging.
+# Each instance is with a process.
+# Over years, it seem that Chrome has less breaking changes than other browsers when dealing with Selenium.
+
+### Internet Explorer 
+
+For Internet Explorer, download the Internet Explorer Driver Server from from http://www.seleniumhq.org/download/
+
+It is recommended to use the 32-bit one, since the 64-bit one is very slow in a Windows 64 bit machine.
+
+
+Noted that Visual Studio will recognize the new path after restarting VS.
