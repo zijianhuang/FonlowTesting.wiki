@@ -16,8 +16,11 @@ Example config:
     <add key="Testing_UseIisExpress" value="True" />
     <add key="Testing_HostSite" value="Fonlow.DemoService" />
     <add key="Testing_HostSiteApplicationPool" value="Clr4IntegratedAppPool" />
-    <add key="Testing_SlnRoot" value="C:\VSProjects\FonlowTesting" />
+    <add key="Testing_SlnRoot" value="SLN_ROOT_.VS" />
     <add key="Testing_BaseUrl" value="http://localhost:4060/" />
+
+**Hints:**
+In Visual Studio 2015 update 2 and above, the information of IIS Express used by IDE is stored in YourSolutionFolder\.vs\config\applicationhost.config, while in older versions the information is stored in %userprofile%\documents\iisexpress\config\applicationhost.config.  So for older versions of VS, you don't need to define Testing_SlnRoot or leave the value empty. For VS 2015 update 2 or above, the value should generally be SLN_ROOT_.VS.
 
 ## Class IisExpressFixture
 Mainly for launching IIS Express only once for one or multiple test classes in the same assembly that talk to the same Website.
