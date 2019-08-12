@@ -29,6 +29,10 @@ Mainly for launching IIS Express only once for one or multiple test classes in t
 
 Test cases: IntegrationTests.IisExpressFistureTests
 
+## Remarks
+
+Upon https endpoints except https://localhost hosted in IIS Express without proper SSL certificate, the tests will fail.
+
 # Assembly Fonlow.Testing
 
 NuGet: https://www.nuget.org/packages/Fonlow.Testing
