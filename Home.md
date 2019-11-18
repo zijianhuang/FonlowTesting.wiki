@@ -44,8 +44,6 @@ In Visual Studio 2015 update 2 and above, the information of IIS Express used by
 
 # Assembly Fonlow.Testing.Http[Core]
 
-NuGet: https://www.nuget.org/packages/Fonlow.Testing.Http
-
 ## Class [HttpClientWithUsername](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpShared/HttpClientWithUsername.cs)
 Wrap a HttpClient instance with a bearer token initialized through username and password. A HttpClient instance could be used concurrently to send multiple requests. Having a bearer token will make subsequent request fast without the need to login again and again.
 
