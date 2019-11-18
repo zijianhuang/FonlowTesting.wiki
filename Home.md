@@ -123,19 +123,19 @@ Sample:
 For functions of a service class decorated by SecurityPermissionAttribute.
 
 Service function sample:
-
+```cs
         [PrincipalPermission(SecurityAction.Demand, Role = RoleConstants.Admin)]
         public void DeleteAccountByUserName(string userName)
         {
             RemoveAccountByUserName(userName);
         }
-
+```
 Test case sample:
-
+```cs
             var service2 = new UserManagementImp();
             Fonlow.Testing.PermissionPrincipalFixture.SetPrincipal("Admin");
             service2.DeleteAccountByUserName(loginName);
-
+```
 ## Class SetupAndTearDownFixture
 
 A base class for creating fixtures that could setup and tear down. The derived class is to be used with XUnit.ICollectionFixture.
