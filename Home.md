@@ -44,10 +44,10 @@ In Visual Studio 2015 update 2 and above, the information of IIS Express used by
 
 # Assembly Fonlow.Testing.Http[Core]
 
-## Class [HttpClientWithUsername](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpShared/HttpClientWithUsername.cs)
+## Class [HttpClientWithUsername](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpCore/HttpClientWithUsername.cs)
 Wrap a HttpClient instance with a bearer token initialized through username and password. A HttpClient instance could be used concurrently to send multiple requests. Having a bearer token will make subsequent request fast without the need to login again and again.
 
-## Class [DefaultHttpClient](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpShared/DefaultHttpClient.cs) and class [DefaultHttpClientWithUsername](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpShared/DefaultHttpClientWithUsername.cs) for HttpClient fixture
+## Class [DefaultHttpClient](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpCore/DefaultHttpClient.cs) and class [DefaultHttpClientWithUsername](https://github.com/zijianhuang/FonlowTesting/blob/master/Fonlow.Testing.HttpCore/DefaultHttpClientWithUsername.cs) for HttpClient fixture
 If all test cases in an assembly are using the same base URL and the same credential, you may use the fixture along with XUnit.ICollectionFixture.
 
 Sample:
@@ -73,7 +73,7 @@ Sample:
     {
         public EntitiesFixture()
         {
-            Api = new DemoWebApi.Controllers.Client.Entities(base.HttpClient, base.BaseUri);
+            Api = new DemoWebApi.Controllers.Client.Entities(HttpClient);
         }
 
         public DemoWebApi.Controllers.Client.Entities Api { get; private set; }
